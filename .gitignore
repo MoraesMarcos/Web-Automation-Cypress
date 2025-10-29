@@ -1,0 +1,4 @@
+node_modules/
+.cypress-cache/
+npm-debug.log*
+*.log

@@ -1,0 +1,23 @@
+{
+  "name": "web-automation-cypress",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MoraesMarcos/Web-Automation-Cypress.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/MoraesMarcos/Web-Automation-Cypress/issues"
+  },
+  "homepage": "https://github.com/MoraesMarcos/Web-Automation-Cypress#readme",
+  "keywords": [],
+  "devDependencies": {
+    "cypress": "^15.5.0"
+  }
+}
